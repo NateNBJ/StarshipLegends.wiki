@@ -19,6 +19,7 @@
 * Fixed fleet fuel and cargo capacity traits not being applied imediately after loading saves in some cases
 * Changed: The amount of XP that counts toward the chance for a ship to earn a new trait after battle is now adjusted based on the ship's power (fleet points), damage dealt, and damage sustained:
 	* shipXpEarned = battleXpEarned * (FP/30 + damageSustained + damageDealt)
+* Changed reputation hullmod icons
 * Changed: Default values for XP required to guarantee new traits have been adjusted to compensate for the change above:
 	* Notable:	80K -> 20K
 	* Well-known:	400K -> 200K

@@ -6,25 +6,28 @@
 	* Efficient/Inefficient Flux Adapters - Adjusts flux usage of energy weapons
 	* Vigilant/Oblivious PD Gunners - Adjusts range of point defense weapons
 	* Skilled/Inept PD Gunners - Adjusts damage dealt to fighters and missiles
-* Added the possibility for remnant fleets to use famous derelicts as bait (especially old, powererful derelicts)
+* Added the ability to pay story tellers for information about any other fleet that's trying to recover a famous derelict
+* Added the possibility for remnant fleets to use famous derelicts as bait (especially old, powerful derelicts)
 	* Added setting "famousDerelictMayBeGuardedByRemnantFleet" for toggling this feature
 	* By default, this setting is only enabled if Ruthless Sector is also enabled
 * Added RemoveTraits console command
-* Fixed reputations not being handled correctly for stock variants of multi-module ships, which could result in a crash in very rare cases
+* Fixed reputations not being handled correctly for stock variants of multi-module ships, which could result in a crash in rare cases at the beginning of a new game
 * Fixed the possibility for ships to earn loyalty related traits even if the loyalty system was disabled
 * Fixed recovered ships not always counting as sustaining 100% damage in some cases (such as after recovering an Excelsior)
 * Fixed a few typos in procedurally generated text
 * Fixed the possibility for mismatches between reported trait changes and actual changes in rare cases
 * Fixed a the top header of battle reports being clipped if no trait or reputation changes were included in the report
-* Fixed fleet fuel and cargo capacity traits not being applied imediately after loading saves in some cases
+* Fixed fleet fuel and cargo capacity traits not being applied immediately after loading saves in some cases
+* Changed: Enemy NPC fleets now have about half the traits, but the effects of their traits have been doubled
+* Changed the formula for determining the chance for each ship to earn a new trait after battle
+	* The base chance for new traits is now much lower, but it is increased for...
+		* Ships that deal and/or sustain a lot of hull damage
+		* Ships with high-level captains
+		* Ships that are generally more powerful (based on FP)
+	* The settings related to trait chances have been completely reworked to support these changes
 * Changed: The amount of XP that counts toward the chance for a ship to earn a new trait after battle is now adjusted based on the ship's power (fleet points), damage dealt, and damage sustained:
 	* shipXpEarned = battleXpEarned * (FP/30 + damageSustained + damageDealt)
 * Changed reputation hullmod icons
-* Changed: Default values for XP required to guarantee new traits have been adjusted to compensate for the change above:
-	* Notable:	80K -> 20K
-	* Well-known:	400K -> 200K
-	* Famous:		2000K -> 2000K
-	* Legendary:	10000K -> 20000K
 * Changed: Traits related to d-mods (lasting damage) are now gradually removed if the ship has no d-mods
 * Changed: Ships with only hardpoint slots can no longer get traits related to weapon rotation speed
 * Changed: Battle reports now have the "Reports" tag instead of the "Fleet log" tag

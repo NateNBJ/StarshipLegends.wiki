@@ -14,6 +14,7 @@
 * Fixed reputations not being handled correctly for stock variants of multi-module ships, which could result in a crash in rare cases at the beginning of a new game
 * Fixed the possibility for ships to earn loyalty related traits even if the loyalty system was disabled
 * Fixed recovered ships not always counting as sustaining 100% damage in some cases (such as after recovering an Excelsior)
+* Fixed the possibility for famous derelicts to end up in constellations with only one system, which aren't named on the map
 * Fixed a few typos in procedurally generated text
 * Fixed the possibility for mismatches between reported trait changes and actual changes in rare cases
 * Fixed a the top header of battle reports being clipped if no trait or reputation changes were included in the report

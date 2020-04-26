@@ -25,8 +25,6 @@
 		* Ships with high-level captains
 		* Ships that are generally more powerful (based on FP)
 	* The settings related to trait chances have been completely reworked to support these changes
-* Changed: The amount of XP that counts toward the chance for a ship to earn a new trait after battle is now adjusted based on the ship's power (fleet points), damage dealt, and damage sustained:
-	* shipXpEarned = battleXpEarned * (FP/30 + damageSustained + damageDealt)
 * Changed reputation hullmod icons
 * Changed: Traits related to d-mods (lasting damage) are now gradually removed if the ship has no d-mods
 * Changed: Ships with only hardpoint slots can no longer get traits related to weapon rotation speed
@@ -49,7 +47,7 @@
 
 1.3.12
 
-* Fixed reputation resets never occuring if the required time to clear the ship's reputation exceded 30 days
+* Fixed reputation resets never occurring if the required time to clear the ship's reputation exceeded 30 days
 * Fixed loyalty to the player character being reset for a ship if the reputation hullmod tooltip was viewed without any captain being assigned
 * Fixed storyteller events breaking if the game was saved and reloaded between first seeing the event and accepting it
 * Fixed an error that could occur when updating from very old versions of starship legends
@@ -169,10 +167,9 @@
 	* Civilian ships now earn traits based on experience earned outside of combat, but no longer gain traits after battle (by default)
 
 * Combat Rating Calculation Improvements:
-	* When a ship earns a rating higher than 100% after a battle, the excess rating is now shared equally betwen all deployed ships
+	* When a ship earns a rating higher than 100% after a battle, the excess rating is now shared equally between all deployed ships
 	* Generally improved how the combat rating system decides whether a new trait should be good or bad
 	* Fixed an issue that could sometimes result in ships not earning new traits when they should
-	* 
 * Added a slew of new settings to adjust how the new features work
 * Added two new trait types that adjust the effectiveness of missiles
 * Added a new icon for battle reports

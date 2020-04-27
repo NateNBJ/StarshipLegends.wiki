@@ -19,6 +19,7 @@
 * Fixed the possibility for mismatches between reported trait changes and actual changes in rare cases
 * Fixed a the top header of battle reports being clipped if no trait or reputation changes were included in the report
 * Fixed fleet fuel and cargo capacity traits not being applied immediately after loading saves in some cases
+* Fixed ships deployed only for autoresolve pursuits getting trait and rating adjustments
 * Changed: Enemy NPC fleets now have about half the traits, but the effects of their traits have been doubled
 * Changed the formula for determining the chance for each ship to earn a new trait after battle
 	* The base chance for new traits is now much lower, but it is increased for...

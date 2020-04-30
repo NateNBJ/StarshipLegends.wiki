@@ -1,3 +1,9 @@
+1.4.1
+
+* Fixed RemoveTraits console command not updating reputation hullmods, which could lead to an error message in the hullmod description
+* Fixed traits not being removed from reputations when they should in some cases
+
+
 1.4.0
 
 * Added 10 new traits:

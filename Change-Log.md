@@ -1,9 +1,10 @@
 1.4.1 (UNRELEASED)
 
-* Fixed RemoveTraits console command not updating reputation hullmods, which could lead to an error message in the hullmod description
+* Fixed RemoveTraits console command not updating reputation hullmods, which could lead to a (harmless) error message in the hullmod description
 * Fixed traits not being removed from reputations when they should in some cases
 * Fixed trait changes still being possible in some cases for ships that are only deployed for autoresolve pursuit
 * Fixed the possibility for irrelevant traits to be chosen to become more prominent
+* Fixed an issue that could prevent irrelevant traits from becoming less prominent for deployed ships in some cases
 
 1.4.0
 

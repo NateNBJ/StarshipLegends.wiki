@@ -5,6 +5,7 @@
 * Fixed trait changes still being possible in some cases for ships that are only deployed for autoresolve pursuit
 * Fixed the possibility for irrelevant traits to be chosen to become more prominent
 * Fixed an issue that could prevent irrelevant traits from becoming less prominent for deployed ships in some cases
+* Changed: Reduced chance of spontaneous malfunctions from the Cursed trait by half
 
 1.4.0
 

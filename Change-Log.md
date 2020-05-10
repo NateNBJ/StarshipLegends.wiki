@@ -1,6 +1,7 @@
 (UNRELEASED CHANGES)
 
 * Fixed trait chance calculation compensating for xpGainMult when XP was earned peacefully, even though xpGainMult only applies to XP earned from combat
+* Changed: Reduced chance of spontaneous malfunctions from the Cursed trait by half (for real this time)
 
 1.4.1
 

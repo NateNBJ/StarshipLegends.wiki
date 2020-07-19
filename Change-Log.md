@@ -1,7 +1,17 @@
 (UNRELEASED CHANGES)
 
 * Fixed trait chance calculation compensating for xpGainMult when XP was earned peacefully, even though xpGainMult only applies to XP earned from combat
-* Changed: Reduced chance of spontaneous malfunctions from the Cursed trait by half (for real this time)
+* Changes to trait balance:
+	* Reduced effect multiplier of "peak performance time" traits from 3 to 2
+	* Reduced effect multiplier of "point defense weapon range" traits from 3 to 2
+	* Reduced effect multiplier of "damage to missiles & fighters" traits from 4 to 3
+	* Reduced effect multiplier of "" traits from 3 to 2
+	* Reduced effect multiplier of "missile rate of fire" traits from 5 to 4
+	* Reduced effect multiplier of "effects from lasting damage" traits from 5 to 4
+	* Reduced chance of spontaneous malfunctions from the Cursed trait by half (for real this time)
+	* Increased effect multiplier of "cargo capacity" traits from 2 to 3
+	* Increased effect multiplier of "fuel capacity" traits from 2 to 3
+
 
 1.4.1
 

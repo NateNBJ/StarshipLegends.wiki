@@ -5,7 +5,6 @@
 	* Reduced effect multiplier of "peak performance time" traits from 3 to 2
 	* Reduced effect multiplier of "point defense weapon range" traits from 3 to 2
 	* Reduced effect multiplier of "damage to missiles & fighters" traits from 4 to 3
-	* Reduced effect multiplier of "" traits from 3 to 2
 	* Reduced effect multiplier of "missile rate of fire" traits from 5 to 4
 	* Reduced effect multiplier of "effects from lasting damage" traits from 5 to 4
 	* Reduced chance of spontaneous malfunctions from the Cursed trait by half (for real this time)

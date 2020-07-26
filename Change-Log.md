@@ -1,7 +1,7 @@
 (UNRELEASED CHANGES)
 
 * Fixed trait chance calculation compensating for xpGainMult when XP was earned peacefully, even though xpGainMult only applies to XP earned from combat
-* Fixed traits that require turret mounts to be considered relevant counting ship system weapons (such as flare launchers) as turrets
+* Fixed some ships without turrets sometimes earning traits that require turrets to be relevant
 * Console command RemoveTraits now supports the tag "irrelevant"
 * Rating reductions due to hull damage have been reduced for Templar ships to compensate for their reliance on hull regeneration
 * Changes to trait balance:

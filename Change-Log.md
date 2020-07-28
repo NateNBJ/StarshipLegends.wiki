@@ -4,8 +4,10 @@
 * Fixed the List console command not working while starship legends was disabled
 * Fixed some ships without turrets sometimes earning traits that require turrets to be relevant
 * Fixed surviving crew sometimes being found on famous derelicts that do not require crew (such as sylphon ships)
+* Fixed battle report "enemies destroyed" list showing d-mod markers for d-mods added after recovery
+* Fixed fleet reputations not being generated for domain-era derelict drone encounters added by HMI
 * Improved error handling for faulty integration data and fleet generation
-* Console command RemoveTraits now supports the tag "irrelevant"
+* Console command RemoveTraits now supports the tag "irrelevant" in order to remove only traits that are not relevant
 * Rating reductions due to hull damage have been reduced for Templar ships to compensate for their reliance on hull regeneration
 * Changes to trait balance:
 	* Reduced effect multiplier of "peak performance time" traits from 3 to 2

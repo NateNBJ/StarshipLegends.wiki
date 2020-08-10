@@ -1,4 +1,4 @@
-(UNRELEASED CHANGES)
+1.4.2
 
 * Fixed trait chance calculation compensating for xpGainMult when XP was earned peacefully, even though xpGainMult only applies to XP earned from combat
 * Fixed the List console command not working while starship legends was disabled

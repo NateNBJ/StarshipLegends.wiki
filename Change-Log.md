@@ -6,6 +6,7 @@
 * Fixed surviving crew sometimes being found on famous derelicts that do not require crew (such as some sylphon ships)
 * Fixed battle report "enemies destroyed" list showing d-mod markers for d-mods added after recovery
 * Fixed fleet reputations not being generated for some special encounters added by HMI
+* Fixed a problem that would occasionally cause enemy fleets to have inappropriate traits
 * Improved error handling for faulty integration data and fleet generation
 * Console command RemoveTraits now supports the tag "irrelevant" in order to remove only traits that are not relevant
 * Rating reductions due to hull damage have been reduced for Templar ships to compensate for their use of hull regeneration

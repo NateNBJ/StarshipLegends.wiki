@@ -1,3 +1,14 @@
+Unreleased Changes:
+
+* Fixed the possibility for routed enemies to appear more than once on battle reports if the battle involved more than one engagement
+* Fixed the possibility for effects to be reduced by more than 100% with custom configurations. The minimum is now -95%
+* Fixed: when faction configurations define irrelevant or inappropriate traits for their fleets those traits will now be ignored
+* Fixed a problem with how famous derelicts were chosen that made weaker ships more likely than they should be
+* Fixed the possibility for unboardable ships to be chosen as famous flagships in rare circumstances
+* Improved handling of a few issues that could be introduced by other mods
+* Changed: Irrelevant DMOD traits are now only reduced/removed after battle when the ship was deployed, for the sake of consistency
+* Changed: Increased effect multiplier of "shield upkeep" traits from 2 to 4
+
 1.4.2
 
 * Fixed trait chance calculation compensating for xpGainMult when XP was earned peacefully, even though xpGainMult only applies to XP earned from combat

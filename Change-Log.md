@@ -6,6 +6,7 @@ Unreleased Changes:
 * Fixed a problem with how famous derelicts were chosen that made weaker ships more likely than they should be
 * Fixed the possibility for unboardable ships to be chosen as famous flagships in rare circumstances
 * Improved handling of a few issues that could be introduced by other mods
+* Changed reputations for redacted and derelict drones to allow their fleets to have much more diverse trait sets
 * Changed: Irrelevant DMOD traits are now only reduced/removed after battle when the ship was deployed, for the sake of consistency
 * Changed: Increased effect multiplier of "shield upkeep" traits from 2 to 4
 

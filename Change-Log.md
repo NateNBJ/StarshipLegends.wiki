@@ -1,4 +1,4 @@
-Unreleased Changes:
+1.4.3
 
 * Fixed the possibility for routed enemies to appear more than once on battle reports if the battle involved more than one engagement
 * Fixed the possibility for effects to be reduced by more than 100% with custom configurations. The minimum is now -95%
@@ -9,6 +9,7 @@ Unreleased Changes:
 * Changed reputations for redacted and derelict drones to allow their fleets to have much more diverse trait sets
 * Changed: Irrelevant DMOD traits are now only reduced/removed after battle when the ship was deployed, for the sake of consistency
 * Changed: Increased effect multiplier of "shield upkeep" traits from 2 to 4
+
 
 1.4.2
 

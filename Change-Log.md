@@ -1,3 +1,9 @@
+Unreleased Changes:
+
+* Fixed max integrity not being counted correctly for some ships with modules, resulting in their damage taken frequently being erroneously reported as 100%
+* Changed: Reduced how frequently remnant fleets have the "deadly" trait by half
+
+
 1.4.3
 
 * Fixed the possibility for routed enemies to appear more than once on battle reports if the battle involved more than one engagement

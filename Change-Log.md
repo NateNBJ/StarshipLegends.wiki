@@ -1,8 +1,9 @@
 Unreleased Changes:
 
 * Updated compatibility to Starsector version 0.95a
-* Made several small improvements thanks to engine improvements from 0.95a
+* Fixed various rare or minor issues thanks to engine improvements from 0.95a
 * Fixed max integrity not being counted correctly for some ships with modules, resulting in their damage taken frequently being erroneously reported as 100%
+* Changed: Distinct visuals and updated icons for reputation hullmods
 * Changed: Reduced how frequently remnant fleets have the "deadly" trait by half
 * Changed: Rating changes between +1% and -1% can no longer result in traits being lost
 * Integragion: Mods that add hull-regenerating ships can now add entries to the merged file at data/config/starship_legends/hull_regen_ships.csv

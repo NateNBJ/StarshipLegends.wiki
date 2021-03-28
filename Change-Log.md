@@ -1,5 +1,6 @@
 Unreleased Changes:
 
+* Updated compatibility to Starsector version 0.95a
 * Fixed max integrity not being counted correctly for some ships with modules, resulting in their damage taken frequently being erroneously reported as 100%
 * Changed: Reduced how frequently remnant fleets have the "deadly" trait by half
 

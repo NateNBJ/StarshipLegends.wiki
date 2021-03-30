@@ -1,4 +1,4 @@
-Unreleased Changes:
+1.5.0
 
 * Updated compatibility to Starsector version 0.95a
 * Fixed various rare or minor issues thanks to engine improvements from 0.95a
@@ -11,7 +11,7 @@ Unreleased Changes:
 	* Ratings are reduced more by damage taken (damageTakenMult increased from 0.65 to 0.85)
 	* Chance for officers to improve loyalty reduced by 50% 
 	* Famous derelicts may be guarded by Remnant fleets
-* Integragion: Mods that add hull-regenerating ships can now add entries to the merged file at data/config/starship_legends/hull_regen_ships.csv
+* Integration: Mods that add hull-regenerating ships can now add entries to the merged file at data/config/starship_legends/hull_regen_ships.csv
 
 
 1.4.3

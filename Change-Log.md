@@ -6,8 +6,8 @@
 * Changed: Distinct visuals and updated icons for reputation hullmods
 * Changed: Reduced how frequently remnant fleets have the "deadly" trait by half
 * Changed: Rating changes between +1% and -1% can no longer result in traits being lost or new negative traits being gained
-* Changed default settings to be a bit more difficult (due to ruthless sector not being available):
-	* More difficult to maintain good traits (baseRating reduced from 0.65 to 0.5
+* Changed default settings to be more difficult (due to ruthless sector not being available):
+	* More difficult to maintain good traits (baseRating reduced from 0.65 to 0.5)
 	* Ratings are reduced more by damage taken (damageTakenMult increased from 0.65 to 0.85)
 	* Chance for officers to improve loyalty reduced by 50% 
 	* Famous derelicts may be guarded by Remnant fleets

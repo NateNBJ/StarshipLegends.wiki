@@ -1,6 +1,6 @@
 1.5.1
 
-* Fixed damage dealt to stations not being counted
+* Fixed damage dealt to stations not being counted toward ratings
 
 
 1.5.0

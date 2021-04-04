@@ -1,3 +1,8 @@
+1.5.1
+
+* Fixed damage dealt to stations not being counted
+
+
 1.5.0
 
 * Updated compatibility to Starsector version 0.95a

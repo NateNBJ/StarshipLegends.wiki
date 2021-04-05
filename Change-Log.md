@@ -1,3 +1,8 @@
+Unreleased Changes:
+
+* Doubled effect of traits that affect CR recovery rate
+
+
 1.5.1
 
 * Fixed damage dealt to stations not being counted toward ratings

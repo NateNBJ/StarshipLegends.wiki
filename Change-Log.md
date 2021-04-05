@@ -1,8 +1,11 @@
 Unreleased Changes:
 
 * Reduced the effect of enemy fleet traits ("fleetTraitEffectMult" reduced from 3 to 2)
-* Doubled effect of traits that affect CR recovery rate
-* Increased ""traitChanceBonusPerPlayerLevel" setting from 0.05 to 0.15 to compensate for the lower level cap in 0.95
+* Doubled effect of traits that affect CR recovery rate (Industrious/Lazy Crew)
+* Changed several settings related to levels to compensate for lower level caps in 0.95
+	* Increased "traitChanceBonusPerPlayerLevel" from 0.05 to 0.15
+	* Increased "traitChanceMultPerPlayerCaptainLevel" from 0.005 to 0.02
+	* Increased "traitChanceMultPerNonPlayerCaptainLevel" from 0.01 to 0.04
 
 
 1.5.1

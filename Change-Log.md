@@ -1,6 +1,8 @@
 Unreleased Changes:
 
+* Reduced the effect of enemy fleet traits ("fleetTraitEffectMult" reduced from 3 to 2)
 * Doubled effect of traits that affect CR recovery rate
+* Increased ""traitChanceBonusPerPlayerLevel" setting from 0.05 to 0.15 to compensate for the lower level cap in 0.95
 
 
 1.5.1

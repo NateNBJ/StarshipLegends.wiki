@@ -1,5 +1,6 @@
 Unreleased Changes:
 
+* Fixed reputation hullmods temporarily being removed from ships with no ordnance points assigned on game load
 * Reduced the effect of enemy fleet traits ("fleetTraitEffectMult" reduced from 3 to 2)
 * Prevented a certain special fleet with a certain special ship from having traits
 * Doubled effect of traits that affect CR recovery rate (Industrious/Lazy Crew)

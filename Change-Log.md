@@ -2,6 +2,11 @@ Unreleased Changes:
 
 * Fixed famous derelicts and flagships sometimes not being recoverable after being destroyed in battle
 * Fixed reputation hullmods temporarily being removed from ships with no ordnance points assigned on game load
+* Improved precision of ship strength estimates to account for S-Mods and the greater significance of officers in 0.95a
+	* Base strength estimate is now based on fleet points (FP) rather than deployment recovery cost
+	* sMods, dMods, and captain skills are taken into consideration when estimating the strength of enemy ships
+	* By default, player ships only take into account the FP of the hull type when estimating strength
+	* Six new settings have been added to support these changes, along with a precise description of how strength is estimated in the settings file
 * Reduced the effect of enemy fleet traits ("fleetTraitEffectMult" reduced from 3 to 2)
 * Prevented a certain special fleet with a certain special ship from having traits
 * Doubled effect of traits that affect CR recovery rate (Industrious/Lazy Crew)

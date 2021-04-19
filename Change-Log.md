@@ -1,5 +1,6 @@
 Unreleased Changes:
 
+* Fixed famous derelicts and flagships sometimes not being recoverable after being destroyed in battle
 * Fixed reputation hullmods temporarily being removed from ships with no ordnance points assigned on game load
 * Reduced the effect of enemy fleet traits ("fleetTraitEffectMult" reduced from 3 to 2)
 * Prevented a certain special fleet with a certain special ship from having traits

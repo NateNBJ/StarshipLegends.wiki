@@ -1,4 +1,4 @@
-1.5.2:
+1.5.2
 
 * Fixed famous derelicts and flagships sometimes not being recoverable after being destroyed in battle
 * Fixed reputation hullmods temporarily being removed from ships with no ordnance points assigned on game load

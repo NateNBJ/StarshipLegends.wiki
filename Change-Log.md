@@ -4,6 +4,8 @@ Unreleased Changes:
 * Fixed reputation hullmods temporarily being removed from ships with no ordnance points assigned on game load
 * Reduced the effect of enemy fleet traits ("fleetTraitEffectMult" reduced from 3 to 2)
 * Prevented a certain special fleet with a certain special ship from having traits
+* Prevented a certain special faction from having traits (may change once more is known)
+* Changed: The names of factions that do not appear in the intel tab are replaced with "undesignated opposing force"
 * Doubled effect of traits that affect CR recovery rate (Industrious/Lazy Crew)
 * Flattened the number of traits enemy fleets could get
 	* Commanders will now grant 2 traits to their fleet at level one, plus one trait for every two additional levels

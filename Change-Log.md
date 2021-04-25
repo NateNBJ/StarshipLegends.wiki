@@ -9,13 +9,13 @@
 * Changed: Civilian ships no longer get traits ("traitChanceMultForReservedCivilianShips" changed from 2 to 0)
 * Changed: Reduced the effect of enemy fleet traits ("fleetTraitEffectMult" reduced from 3 to 2)
 * Changed: Doubled effect of traits that affect CR recovery rate (Industrious/Lazy Crew)
-* Changed: Flattened the number of traits enemy fleets could get
-	* Commanders will now grant 2 traits to their fleet at level one, plus one trait for every two additional levels
-	* (Previously it was one trait per level)
 * Changed several settings related to levels to compensate for lower level caps in 0.95
 	* Increased "traitChanceBonusPerPlayerLevel" from 0.05 to 0.15
 	* Increased "traitChanceMultPerPlayerCaptainLevel" from 0.005 to 0.02
 	* Increased "traitChanceMultPerNonPlayerCaptainLevel" from 0.01 to 0.04
+* Changed: Flattened the number of traits enemy fleets could get
+	* Commanders will now grant 2 traits to their fleet at level one, plus one trait for every two additional levels
+	* (Previously it was one trait per level)
 
 
 1.5.1

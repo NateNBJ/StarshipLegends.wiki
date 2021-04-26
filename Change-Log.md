@@ -1,3 +1,10 @@
+1.5.3 (unreleased)
+
+* Fixed not checking hullmods made permanent with story points when considering trait compatibility
+* Added a few trait/hullmod incompatibilities (for example, shield traits are now incompatible with Shield Shunt)
+* Added "considerNormalHullmodsForTraitCompatibility" setting. Defaults to false
+
+
 1.5.2
 
 * Fixed famous derelicts and flagships sometimes not being recoverable after being destroyed in battle

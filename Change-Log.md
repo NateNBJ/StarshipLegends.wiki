@@ -2,10 +2,11 @@
 
 * Fixed not checking hullmods made permanent with story points when considering trait compatibility
 * Changed: Made a few trait/hullmod combinations incompatible (for example, shield traits are now incompatible with Shield Shunt)
+* Changed: Ship strength estimates are now based on deployment points rather than recovery cost
+* Changed: Loyalty can no longer be reduced unless a ship takes sufficient hull damage in battle. Less damage is required at higher loyalty levels
 * Added "considerNormalHullmodsForTraitCompatibility" setting (false by default)
-* Ship strength estimates are now based on deployment points rather than recovery cost
 * Added a new, optional method of estimating ship strength (disabled by default)
-	* Base strength estimate is now based on fleet points (FP) rather than deployment recovery cost
+	* Base strength estimate is based on adjusted fleet points (FP) rather than deployment recovery cost
 	* sMods, dMods, and captain skills may be taken into consideration when estimating the strength of ships
 	* Player level may be taken into consideration when estimating the strength of player ships
 	* Eight new settings have been added to support this, along with a precise description of how strength is estimated in the settings file

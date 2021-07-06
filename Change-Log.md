@@ -1,3 +1,8 @@
+1.5.4
+
+* Fixed defending a station through the "consider your military options" dialogue resulting in a broken battle where you attack the station instead
+
+
 1.5.3
 
 * Fixed not checking sMods (hullmods made permanent with story points) when considering trait compatibility
@@ -10,6 +15,7 @@
 	* sMods, dMods, and captain skills may be taken into consideration when estimating the strength of ships
 	* Player level may be taken into consideration when estimating the strength of player ships
 	* Eight new settings have been added to support this, along with a precise description of how strength is estimated in the settings file
+
 
 1.5.2
 

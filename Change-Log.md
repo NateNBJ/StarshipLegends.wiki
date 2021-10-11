@@ -4,8 +4,9 @@ Unreleased:
 	* The "improveLoyaltyChanceMult" and "worsenLoyaltyChanceMult" settings are no longer ignored
 	* High loyalty now makes further loyalty improvements less likely, and loyalty reductions more likely
 	* Low loyalty now makes further loyalty reductions less likely, and loyalty improvements more likely
-* Fixed: Damage taken by the new variants of the excelsior (from the Ship & Weapon Pack mod) are no longer taken into consideration by rating calculations
+* Fixed: Damage taken by the new variants of the excelsior are no longer taken into consideration by rating calculations
 * Fixed enemy fleet traits not having any effect if no player ship has ever earned a trait
+* Fixed reputations not propagating to ship modules properly
 
 
 1.5.4

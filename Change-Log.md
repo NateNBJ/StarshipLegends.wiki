@@ -1,4 +1,4 @@
-Unreleased:
+1.5.5
 
 * Fixed the chance for loyalty changes not being calculated correctly:
 	* The "improveLoyaltyChanceMult" and "worsenLoyaltyChanceMult" settings are no longer ignored

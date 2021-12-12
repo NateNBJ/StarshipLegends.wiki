@@ -1,3 +1,9 @@
+1.5.6
+
+* Updated compatibility to Starsector version 0.95.1a
+* Fixed a version checking issue that prevented loading with Starsector 0.95.1
+
+
 1.5.5
 
 * Fixed the chance for loyalty changes not being calculated correctly:

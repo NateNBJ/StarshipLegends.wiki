@@ -1,3 +1,34 @@
+2.0.0 - UNRELEASED (NOT SAVE COMPATIBLE WITH PREVIOUS VERSIONS):
+
+* Major Changes:
+	* Overhauled the underlying structure of the mod due to extensive changes, meaning this version is not save compatible with previous versions
+	* Completely removed the combat rating system (My apologies to those of you who liked it, but it was too much of a mess...)
+	* The traits ships earn are now predetermined based on their unique ID
+	* A new type of bar event allows traits to be adjusted (and sometimes turned from bad to good by sacrificing loyalty)
+	* Ship reputations may no longer be reset by extended mothballing, because now they would just earn the same traits again anyway
+	* Ships now accrue XP (hidden by default) toward new traits and loyalty instead of being based on chance
+	* When a ship is disabled, the crew will lose two tiers of loyalty toward their captain, if applicable
+	* Traits now come in pairs, and are unlocked in such a way that the best pairs are unlocked last
+	* The next pair of traits that haven't been unlocked yet can be seen in the reputation hullmod tooltip: "Rumored traits"
+	* When loyalty is "Insubordinate" or below, the maximum CR of the ship will be reduced. Removing the captain is a valid remedy to this problem
+	* Loyalty may now go as low as "Mutinous," and, temporarily, as high as "Inspired"
+	* Many settings have been added to and removed from the options file
+* Added "Inspirations": a new maximum loyalty level that expires after 30-120 days, depending on how much xp the ship has earned since the end of the previous inspiration
+* Added reputation themes: Sometimes, the traits ships earn will not be completely random, but instead based on hand-tailored probability tables
+* Added 7 new bar event variations allowing you to:
+	* Convert one of your ship's traits to a randomly selected trait of the same sign/goodness
+	* Sacrifice loyalty to make a negative trait positive
+	* Sacrifice loyalty to remove one dmod
+	* Sell one of your famous or legendary ships at a premium, even if it's not currently in your fleet (must be in storage at a market, not an abandoned location)
+	* Hire overeager crew who will somewhat improve loyalty for one of your ships
+	* Hire on new officers, along with their loyal crew and noteworthy ship
+	* Read a short summary of the service record of one of your ships after it reaches legendary status, granting 1 story point
+* Added 2 new traits that are only available to ships that can mount sufficient missile/energy weapons:
+	* Large/Small Ammo Hoppers - Adjusts ammo capacity
+	* Rapid/Sluggish Ammo Forge - Adjusts ammo regen rate
+
+
+
 1.5.6
 
 * Updated compatibility to Starsector version 0.95.1a

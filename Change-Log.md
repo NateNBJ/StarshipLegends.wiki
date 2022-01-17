@@ -17,8 +17,8 @@
 * Added reputation themes: Sometimes, the traits ships earn will not be completely random, but instead based on hand-tailored probability tables
 * Added 7 new bar event variations allowing you to:
 	* Convert one of your ship's traits to a randomly selected trait of the same sign/goodness
-	* Sacrifice loyalty to make a negative trait positive
-	* Sacrifice loyalty to remove one dmod
+	* Sacrifice loyalty to make a negative trait positive (only if loyalty is at least "Fiercely Loyal")
+	* Sacrifice loyalty to remove one dmod (only if loyalty is at least "Loyal")
 	* Sell one of your famous or legendary ships at a premium, even if it's not currently in your fleet (must be in storage at a market, not an abandoned location)
 	* Hire overeager crew who will somewhat improve loyalty for one of your ships
 	* Hire on new officers, along with their loyal crew and noteworthy ship

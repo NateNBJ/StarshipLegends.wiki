@@ -22,7 +22,7 @@
 	* Sell one of your famous or legendary ships at a premium, even if it's not currently in your fleet (must be in storage at a market, not an abandoned location)
 	* Hire overeager crew who will somewhat improve loyalty for one of your ships
 	* Hire on new officers, along with their loyal crew and noteworthy ship
-	* Read a short summary of the service record of one of your ships after it reaches legendary status, granting 1 story point
+	* Read a short summary of the service record of one of your ships after it reaches legendary status (once per ship), granting 1 story point
 * Added 2 new traits that are only available to ships that can mount sufficient missile/energy weapons:
 	* Large/Small Ammo Hoppers - Adjusts ammo capacity
 	* Rapid/Sluggish Ammo Forge - Adjusts ammo regen rate

@@ -13,7 +13,7 @@
 	* When loyalty is "Insubordinate" or below, the maximum CR of the ship will be reduced. Removing the captain is a valid remedy to this problem
 	* Loyalty may now go as low as "Mutinous," and, temporarily, as high as "Inspired"
 	* Many settings have been added to and removed from the options file
-* Added "Inspirations": a new maximum loyalty level that expires after 30-120 days, depending on how much xp the ship has earned since the end of the previous inspiration
+* Added "Inspirations": A new maximum loyalty level that procs randomly and expires after 30-120 days, depending on how much xp the ship has earned since the end of the previous inspiration
 * Added reputation themes: Sometimes, the traits ships earn will not be completely random, but instead based on hand-tailored probability tables
 * Added 7 new bar event variations allowing you to:
 	* Convert one of your ship's traits to a randomly selected trait of the same sign/goodness

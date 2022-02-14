@@ -4,12 +4,13 @@
 	* Overhauled the underlying structure of the mod due to extensive changes, meaning this version is not save compatible with previous versions
 	* Completely removed the combat rating system (My apologies to those of you who liked it, but it was too much of a mess...)
 	* The traits ships earn are now predetermined based on their unique ID
-	* A new type of bar event allows traits to be adjusted (and sometimes turned from bad to good by sacrificing loyalty)
-	* Ship reputations may no longer be reset by extended mothballing, because now they would just earn the same traits again anyway
+	* With default settings, ships will have between 1 and 4 negative traits by the time they are legendary
+	* New events allow traits to be adjusted (and sometimes turned from bad to good by sacrificing loyalty)
+	* Ship reputations may no longer be reset by extended mothballing (now they would just earn the same traits again anyway)
 	* Ships now accrue XP (hidden by default) toward new traits and loyalty instead of being based on chance
-	* When a ship is disabled, the crew will lose two tiers of loyalty toward their captain, if applicable
+	* Loyalty is no longer reduced due to hull damage, instead, two tiers of loyalty is lost whenever a ship is disabled
 	* Traits now come in pairs, and are unlocked in such a way that the best pairs are unlocked last
-	* The next pair of traits that haven't been unlocked yet can be seen in the reputation hullmod tooltip: "Rumored traits"
+	* The next pair of traits that haven't been unlocked yet can be seen in the reputation hullmod tooltip ("Rumored traits")
 	* When loyalty is "Insubordinate" or below, the maximum CR of the ship will be reduced. Removing the captain is a valid remedy to this problem
 	* Loyalty may now go as low as "Mutinous," and, temporarily, as high as "Inspired"
 	* Many settings have been added to and removed from the options file
@@ -23,6 +24,7 @@
 	* Hire overeager crew who will somewhat improve loyalty for one of your ships
 	* Hire on new officers, along with their loyal crew and noteworthy ship
 	* Read a short summary of the service record of one of your ships after it reaches legendary status (once per ship), granting 1 story point
+* Added a random intel event that allows you to convert one of your ship's traits to a randomly selected trait of the same sign/goodness
 * Added 2 new traits that are only available to ships that can mount sufficient missile/energy weapons:
 	* Large/Small Ammo Hoppers - Adjusts ammo capacity
 	* Rapid/Sluggish Ammo Forge - Adjusts ammo regen rate

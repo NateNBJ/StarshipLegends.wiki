@@ -1,4 +1,4 @@
-2.0.0 - UNRELEASED (NOT SAVE COMPATIBLE WITH PREVIOUS VERSIONS):
+2.0.0 (NOT SAVE COMPATIBLE WITH PREVIOUS VERSIONS):
 
 * Major Changes:
 	* Overhauled the underlying structure of the mod due to extensive changes, meaning this version is not save compatible with previous versions

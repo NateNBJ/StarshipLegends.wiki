@@ -1,3 +1,10 @@
+2.0.1
+
+* Fixed an error that could occur when ships without ship systems earn new traits
+* Fixed an incompatibility issue with versions of Ruthless Sector prior to 1.3.0
+* Reduced default frequency of famous flagship story events somewhat ("famousFlagshipIntel" setting from 1.5 to 1.0)
+
+
 2.0.0 (NOT SAVE COMPATIBLE WITH PREVIOUS VERSIONS)
 
 * Major Changes:

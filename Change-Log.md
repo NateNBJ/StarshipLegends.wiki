@@ -1,7 +1,9 @@
 2.0.2
 
-* Fixed inappropriate phrasing related to loyalty and automated ships. For AI cores, loyalty is now referred to as "integration status"
-* Fixed "loyalty" to AI cores being forgotten when cores were removed
+* Improved various aspects of how the loyalty system works with automated ships and neural links:
+	* Replaced inappropriate phrasing related to loyalty and automated ships. For AI cores, loyalty is now referred to as "integration status"
+	* Fixed "loyalty" to AI cores being forgotten when cores were removed
+	* Neurally linked ships are counted as being controlled by the player for purposes of loyalty
 * Fixed a certain bar event from making it possible to have officers in excess of officer capacity
 * Fixed special defense systems (like the vanguard's damper field) being counted as phase cloaks, resulting in irrelevant phase traits (which will be replaced automatically)
 * Changed how loyalty loss works to be more forgiving to ships that are relatively weak, or intended to be recovered frequently:

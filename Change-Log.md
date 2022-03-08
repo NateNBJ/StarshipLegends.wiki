@@ -13,6 +13,7 @@
 	* Added new settings to support these features
 * Changed: D-mods are now factored in to the strength estimation of player ships
 * Changed: Reduced the effects of ship system related traits by 1/3
+* Changed: Destroyed ships that aren't recovered are now shown on battle reports
 
 
 2.0.1

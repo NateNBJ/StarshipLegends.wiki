@@ -1,3 +1,18 @@
+2.0.2
+
+* Fixed inappropriate phrasing related to loyalty and automated ships. For AI cores, loyalty is now referred to as "integration status"
+* Fixed "loyalty" to AI cores being forgotten when cores were removed
+* Fixed a certain bar event from making it possible to have officers in excess of officer capacity
+* Fixed special defense systems (like the vanguard's damper field) being counted as phase cloaks, resulting in irrelevant phase traits (which will be replaced automatically)
+* Changed how loyalty loss works to be more forgiving to ships that are relatively weak, or intended to be recovered frequently:
+	* Ships lose up to two loyalty levels when disabled (as before)
+	* Loyalty loss is reduced based on crew loss reduction from all sources (e.g. Reiniforced Bukheads, Damage Control, Containment Procedures)
+	* Loyalty loss is reduced based on the ship's estimated strength compared to the strongest ship in the enemy fleet
+	* Added new settings to support these features
+* Changed: D-mods are now factored in to the strength estimation of player ships
+* Changed: Reduced the effects of ship system related traits by 1/3
+
+
 2.0.1
 
 * Fixed an error that could occur when ships without ship systems earn new traits

@@ -6,6 +6,7 @@
 	* Neurally linked ships are counted as being controlled by the player for purposes of loyalty
 * Fixed a certain bar event from making it possible to have officers in excess of officer capacity
 * Fixed special defense systems (like the vanguard's damper field) being counted as phase cloaks, resulting in irrelevant phase traits (which will be replaced automatically)
+* Added SetRepTheme console command, granting more control over the type of traits ships get (it's also pretty easy to create your own, new themes)
 * Changed how loyalty loss works to be more forgiving to ships that are relatively weak, or intended to be recovered frequently:
 	* Ships lose up to two loyalty levels when disabled (as before)
 	* Loyalty loss is reduced based on crew loss reduction from all sources (e.g. Reiniforced Bukheads, Damage Control, Containment Procedures)

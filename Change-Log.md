@@ -1,4 +1,4 @@
-2.1.0 (UNRELEASED)
+2.1.0
 
 * Improved various aspects of how the loyalty system works with automated ships and neural links:
 	* Replaced inappropriate phrasing related to loyalty and automated ships. For AI cores, loyalty is now referred to as "integration status"

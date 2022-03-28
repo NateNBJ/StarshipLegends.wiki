@@ -1,4 +1,4 @@
-2.1.1 (UNRELEASED)
+2.1.1
 
 * Fixed an error that would occasionally occur during some bar events
 * Fixed an error that occurred after a certain battle from the Sunrider mod

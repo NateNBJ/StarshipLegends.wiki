@@ -1,3 +1,13 @@
+2.1.1 (UNRELEASED)
+
+* Fixed an error that would occasionally occur during some bar events
+* Fixed an error that occurred after a certain battle from the Sunrider mod
+* Fixed a few issues with integration status (loyalty) progression not working correctly for AI cores
+* Fixed displaying the player character as the captain of neurally linked ships when the player character is assigned to a non-linked ship
+* Changed: Famous flagships are now more likely to have more s-mods and traits
+* Changed: added verbiage to make it clear that famous flagship rumors are intended to narrow down the location of bounty targets
+
+
 2.1.0
 
 * Improved various aspects of how the loyalty system works with automated ships and neural links:

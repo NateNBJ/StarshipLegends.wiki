@@ -4,6 +4,7 @@
 * Fixed an error that occurred after a certain battle from the Sunrider mod
 * Fixed a few issues with integration status (loyalty) progression not working correctly for AI cores
 * Fixed displaying the player character as the captain of neurally linked ships when the player character is assigned to a non-linked ship
+* Fixed the possibility of hullmods being chosen as s-mods that aren't allowed to be s-mods in some cases
 * Changed: Famous flagships are now more likely to have more s-mods and traits
 * Changed: added verbiage to make it clear that famous flagship rumors are intended to narrow down the location of bounty targets
 

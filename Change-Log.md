@@ -1,3 +1,9 @@
+2.1.2 (UNRELEASED)
+
+* Fixed a few typos and grammatical errors
+* Fixed an error that could occur when choosing traits for ships with undefined defensive systems
+
+
 2.1.1
 
 * Fixed integration status (loyalty) progression not working correctly for AI cores

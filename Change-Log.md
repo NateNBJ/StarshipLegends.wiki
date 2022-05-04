@@ -1,7 +1,10 @@
 2.1.2 (UNRELEASED)
 
-* Fixed a few typos and grammatical errors
 * Fixed an error that could occur when choosing traits for ships with undefined defensive systems
+* Fixed a few typos and grammatical errors
+* Fixed a few cases where crew-related phrasing could be used for automated ships
+* Fixed the possibility of gawking spacers to join automated ships
+* Improved transparency for the cost of agreeing to some bar events, especially where loyalty may be lost
 
 
 2.1.1

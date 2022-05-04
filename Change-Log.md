@@ -1,4 +1,4 @@
-2.1.2 (UNRELEASED)
+2.1.2
 
 * Fixed an error that could occur when choosing traits for ships with undefined defensive systems
 * Fixed a few typos and grammatical errors

@@ -1,3 +1,10 @@
+2.1.3 (UNRELEASED)
+
+* Fixed several settings not working (showShipXp, showShipXpInDevMode, rumoredTraitsShown, rumoredTraitsShownInDevMode)
+* Fixed an error that could occur when the sector is configured to generate with no NPC markets
+* Fixed a few typos and other minor issues
+
+
 2.1.2
 
 * Fixed an error that could occur when choosing traits for ships with undefined defensive systems

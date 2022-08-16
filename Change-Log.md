@@ -3,6 +3,7 @@
 * Fixed several settings not working (showShipXp, showShipXpInDevMode, rumoredTraitsShown, rumoredTraitsShownInDevMode)
 * Fixed an error that could occur when the sector is configured to generate with no NPC markets
 * Fixed a few typos and other minor issues
+* Renamed some traits in order to avoid confusion
 
 
 2.1.2

@@ -4,6 +4,7 @@
 * Fixed an error that could occur when the sector is configured to generate with no NPC markets
 * Fixed an error that caused the battle report not to display for battles in which a ship with a mutinous crew was recovered
 * Fixed AI ships being treated as crew ships sometimes during bar events
+* Fixed mothballed ships earning reputation from peacefully earned xp
 * Fixed a few typos and other minor issues
 * Renamed some traits in order to avoid confusion
 

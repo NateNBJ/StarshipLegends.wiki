@@ -1,5 +1,6 @@
 2.1.3 (UNRELEASED)
 
+* Added "traitPairsPerTier" setting to the config file, which can increase the number of traits your ships can get
 * Fixed several settings not working (showShipXp, showShipXpInDevMode, rumoredTraitsShown, rumoredTraitsShownInDevMode)
 * Fixed an error that could occur when the sector is configured to generate with no NPC markets
 * Fixed an error that caused the battle report not to display for battles in which a ship with a mutinous crew was recovered

@@ -1,5 +1,9 @@
 2.2.0 (UNRELEASED)
 
+* Improved reputation growth to give players more control while making legendary ships less common
+	* Chroniclers?
+	* Added a new loyalty effect that speeds up fame growth by 25, 50, 100, and 200 percent for Confident, Loyal, Feircly Loyal, and Inspired, respectively
+	* Further stratified xp requirements for each tier, with Famous requiring twice as much and Legendary requiring four times as much
 * Added "traitPairsPerTier" setting to the config file, which can increase the number of traits your ships can get
 * Added ships lost by the player to the pool of possible derelicts for famous derelict salvage missions
 * Fixed several settings not working (showShipXp, showShipXpInDevMode, rumoredTraitsShown, rumoredTraitsShownInDevMode)

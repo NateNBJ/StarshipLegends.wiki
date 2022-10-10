@@ -1,4 +1,4 @@
-2.1.3 (UNRELEASED)
+2.2.0 (UNRELEASED)
 
 * Added "traitPairsPerTier" setting to the config file, which can increase the number of traits your ships can get
 * Fixed several settings not working (showShipXp, showShipXpInDevMode, rumoredTraitsShown, rumoredTraitsShownInDevMode)
@@ -7,6 +7,7 @@
 * Fixed AI ships being treated as crew ships sometimes during bar events
 * Fixed mothballed ships earning reputation from peacefully earned xp
 * Fixed a few typos and other minor issues
+* Improved and expanded prose for a few interactions
 * Changed: AI cores are no longer affected by integration status (loyalty) unless fully integrated
 * Changed: Renamed some traits in order to avoid confusion
 

@@ -6,6 +6,7 @@
 * Fixed an error that caused the battle report not to display for battles in which a ship with a mutinous crew was recovered
 * Fixed AI ships being treated as crew ships sometimes during bar events
 * Fixed mothballed ships earning reputation from peacefully earned xp
+* Fixed an issue that caused malfunctions caused by traits to occur a bit more than intended
 * Fixed a few typos and other minor issues
 * Improved and expanded prose for a few interactions
 * Changed: AI cores are no longer affected by integration status (loyalty) unless fully integrated

@@ -2,7 +2,9 @@
 
 * Improved reputation growth to give players more control while making legendary ships less common
 	* Added a new loyalty effect that speeds up reputation growth by 25, 50, 100, and 200 percent for Confident, Loyal, Feircly Loyal, and Inspired, respectively
-	* Added a new bar encounter where various types of "chroniclers" may ask to travel with one of your ships for a while and document the various adventures it is involved in, which drastically increases reputation growth rate for the duration
+	* Added a new bar encounter where various types of "chroniclers" may ask to travel with one of your ships for a several months and document the various adventures it is involved in
+	* By default, chroniclers increase reputation growth rate by 100% for combat ships and 500% for civilian ships
+	* Added settings to adjust the bonuses above: fameBonusFromChroniclersForCombatShips and fameBonusFromChroniclersForCivilianShips
 	* Further stratified xp requirements for each tier, with Famous requiring twice as much and Legendary requiring four times as much
 * Added "traitPairsPerTier" setting to the config file, which can increase the number of traits your ships can get
 * Added ships lost by the player to the pool of possible derelicts for famous derelict salvage missions

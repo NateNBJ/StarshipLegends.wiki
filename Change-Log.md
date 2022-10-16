@@ -11,7 +11,7 @@
 * Fixed several settings not working (showShipXp, showShipXpInDevMode, rumoredTraitsShown, rumoredTraitsShownInDevMode)
 * Fixed an error that could occur when the sector is configured to generate with no NPC markets
 * Fixed an error that caused the battle report not to display for battles in which a ship with a mutinous crew was recovered
-* Fixed ships that don't have captains earning much more xp from battles than those that do
+* Fixed ships that don't have captains earning more xp from battles than those that do
 * Fixed mothballed ships earning reputation from peacefully earned xp
 * Fixed malfunctions caused by traits occurring too often, especially for small ships with few engines and weapon mounts
 * Fixed a few typos and other minor issues (many of which involved mix-ups between crewed and AI ships)

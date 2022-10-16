@@ -1,6 +1,6 @@
 2.2.0 (UNRELEASED)
 
-* Improved reputation growth to give players more control while making legendary ships less common
+* Improved reputation growth to give players more control while also making legendary ships more uncommon/special
 	* Added a new loyalty effect that speeds up reputation growth by 25, 50, 100, and 200 percent for Confident, Loyal, Feircly Loyal, and Inspired, respectively
 	* Added a new bar encounter where various types of "chroniclers" may ask to travel with one of your ships for a several months and document the various adventures it is involved in
 	* By default, chroniclers increase reputation growth rate by 100% for combat ships and 500% for civilian ships

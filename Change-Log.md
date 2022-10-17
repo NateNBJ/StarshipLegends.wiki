@@ -17,7 +17,7 @@
 * Fixed a few typos and other minor issues (many of which involved mix-ups between crewed and AI ships)
 * Improved and expanded prose for a few interactions
 * Changed: Effect magnitudes are now displayed when considering trait alternatives
-* Changed: Rival salvage fleets will now be much more aggressive while preparing to recover famous derelicts
+* Changed: Rival salvage fleets will now be much more aggressive while preparing to recover famous derelicts, even if pirates are not hostile toward the player
 * Changed: AI cores are no longer affected by integration status (loyalty) unless fully integrated
 * Changed: Renamed some traits in order to avoid confusion
 

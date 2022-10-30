@@ -6,7 +6,8 @@
 	* By default, chroniclers increase reputation growth rate by 100% for combat ships and 500% for civilian ships
 	* Added settings to adjust the bonuses above: fameBonusFromChroniclersForCombatShips and fameBonusFromChroniclersForCivilianShips
 	* Further stratified xp requirements for each tier, with Famous requiring twice as much and Legendary requiring four times as much
-* Added "traitPairsPerTier" setting to the config file, which can increase the number of traits your ships can get
+* Added "traitPairsPerTier" setting to the config file, which can increase the number of traits your ships can get. This may skew trait distribution
+* Added three new traits that affect loyalty loss chance, the best of which can only be earned by ships with rugged construction
 * Added ships lost by the player to the pool of possible derelicts for famous derelict salvage missions
 * Fixed several settings not working (showShipXp, showShipXpInDevMode, rumoredTraitsShown, rumoredTraitsShownInDevMode)
 * Fixed an error that could occur when the sector is configured to generate with no NPC markets

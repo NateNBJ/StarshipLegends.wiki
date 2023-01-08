@@ -1,14 +1,17 @@
 2.2.0 (UNRELEASED)
 
 * Improved reputation growth to give players more control while also making legendary ships more uncommon/special
-	* Added a new loyalty effect that speeds up reputation growth by 25, 50, 100, and 200 percent for Confident, Loyal, Feircly Loyal, and Inspired, respectively
+	* Added a new loyalty effect that speeds up reputation growth by 25, 50, 100, and 200 percent for Confident, Loyal, Fiercly Loyal, and Inspired, respectively
 	* Added a new bar encounter where various types of "chroniclers" may ask to travel with one of your ships for a several months and document the various adventures it is involved in
 	* By default, chroniclers increase reputation growth rate by 100% for combat ships and 500% for civilian ships
 	* Added settings to adjust the bonuses above: fameBonusFromChroniclersForCombatShips and fameBonusFromChroniclersForCivilianShips
 	* Further stratified xp requirements for each tier, with Famous requiring twice as much and Legendary requiring four times as much
-* Added "traitPairsPerTier" setting to the config file, which can increase the number of traits your ships can get. This may skew trait distribution
+* Integrated with LunaLib to add a settings menu
+	* If LunaLib is used then the old settings file will be overridden, otherwise it will work as before
+	* You can get LunaLib at https://fractalsoftworks.com/forum/index.php?topic=25658.0
 * Added three new traits that affect loyalty loss chance, the best of which can only be earned by ships with rugged construction
 * Added ships lost by the player to the pool of possible derelicts for famous derelict salvage missions
+* Added integration features for the creation of new traits by other mods
 * Fixed several settings not working (showShipXp, showShipXpInDevMode, rumoredTraitsShown, rumoredTraitsShownInDevMode)
 * Fixed an error that could occur when the sector is configured to generate with no NPC markets
 * Fixed an error that caused the battle report not to display for battles in which a ship with a mutinous crew was recovered
